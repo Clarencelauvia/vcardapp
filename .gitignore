@@ -1,0 +1,17 @@
+# Backend (Node.js)
+backend/node_modules
+backend/.env
+backend/dist
+backend/build
+backend/logs
+backend/*.log
+
+# Frontend (React / Vite)
+frontend/node_modules
+frontend/dist
+frontend/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode
